@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(151, 52, 243);
+    width: 300px;
+    height: 150px;
+    margin: auto;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 10px 10px 10px rgb(228, 139, 228);
+}
+
+.container h1{
+    color: white;
+}
+
+.quoteDisplay{
+    width: 600px;
+    height: 100px;
+    border: 2px outset blueviolet;
+    margin: 50px auto;
+    text-align: center;
+    padding: 35px 0;
+}
+
+#quote{
+    font-size: 25px;
+    color: blueviolet;
+}
+.buttonContainer{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#getQuote{
+    width: 100px;
+    height: 80px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: violet;
+    color: white;
+    cursor: pointer;
+
+}
+
+#getQuote:hover{
+    width: 120px;
+    height: 90px;
+    transition: 0.3s ease-in-out;
+}
